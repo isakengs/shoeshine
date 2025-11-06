@@ -1,0 +1,35 @@
+[project]
+name = "shoeshine"
+version = "0.1.0"
+description = "Text post-processing tool for filtering and replacing content from LLM outputs."
+readme = "README.md"
+long_description_content_type = "text/markdown"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Isak Engström", url = "https://github.com/isakengs" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Text Processing :: Filters"
+]
+keywords = ["LLM", "text-processing", "replacements", "filter", "CLI"]
+
+dependencies = []
+
+[project.scripts]
+shoeshine = "shoeshine.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/isakengs/shoeshine"
+Repository = "https://github.com/isakengs/shoeshine"
+Issues = "https://github.com/isakengs/shoeshine/issues"
+Documentation = "https://github.com/isakengs/shoeshine#readme"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
